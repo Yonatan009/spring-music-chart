@@ -1,0 +1,11 @@
+replicaCount: 1
+
+name: spring-music
+
+image:
+  repository: yanivomc/spring-music
+  tag: latest
+
+service:
+  name: spring-service
+  type: LoadBalancer
